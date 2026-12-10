@@ -49,11 +49,10 @@ h1 {
     font-size: 27px;
 }
 
-/* TODO CSS 6: Passt die Bildgroesse an und gebt dem Bild bei Bedarf einen Rahmen. */
+/* TODO CSS 6: Passt die Bildgroesse an und gebt dem Bild einen Rahmen. */
 img {
     width: 240px;
     height: 145px;
-    border: 2px solid #555555;
 }
 
 /* TODO CSS 7: Gestaltet den Footer passend zum Rest der Website. Aendert z. B. Hintergrundfarbe und padding. */
