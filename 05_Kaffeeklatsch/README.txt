@@ -2,9 +2,9 @@ KAFFEEKLATSCH – START HIER
 
 SEITEN UND INFORMATIONEN
 - index.html: PDF S. 5 – Seitentitel, Slogan und Vorstellung des Cafés
-- speisekarte.html: PDF S. 5 – fünf der neun regulären Speisen/Getränke mit Preisen
-- besuch.html: PDF S. 5 – die übrigen vier regulären Speisen/Getränke und alle vier neuen Spezialitäten mit Preisen
-- kontakt.html: PDF S. 5 – Öffnungszeiten, Standort und Kontaktdaten
+- speisekarte.html: PDF S. 5 – Speiseliste + neue Speisen
+- besuch.html: PDF S. 5 – Öffnungszeiten und Standort
+- kontakt.html: PDF S. 5 – Kontaktdaten
 
 ARBEITSAUFTEILUNG
 - Team A (2 Personen): index.html und besuch.html
