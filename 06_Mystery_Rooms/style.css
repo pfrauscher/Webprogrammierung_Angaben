@@ -1,11 +1,4 @@
-/* CSS-ARBEITSAUFTEILUNG – siehe ARBEITSVERTEILUNG.txt
-   Paket A: CSS-TODOs 1, 6, 10 (body, Bild, Rahmen/Ecken)
-   Paket B: CSS-TODOs 2, 5, 7 (Kopfzeile, Hauptueberschrift, Footer)
-   Paket C: CSS-TODOs 3, 11 (Navigation und Flexbox/Grid)
-   Paket D: CSS-TODOs 4, 8, 9 (Inhaltsbereich und eigene Klasse .wichtig erstellen/verwenden)
-   Jede Person bearbeitet das Paket, das neben ihrer HTML-Seite angegeben ist.
-*/
-/* Mystery Rooms – alte Escape-Room-Website aus dem Jahr 2025 */
+
 /* TODO CSS 1: Aendert Hintergrundfarbe, Schriftfamilie, Schriftgroesse und Textfarbe der gesamten Website. */
 body {
     font-family: Arial, sans-serif;
